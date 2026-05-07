@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "name": "Mango Overload",
+        "price": 95,
+        "image": "image/MangoOverload.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Mango Cheesecake",
+        "price": 95,
+        "image": "image/MangoCheesecake.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Oreo Cheesecake",
+        "price": 95,
+        "image": "image/OreoCheesecake.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Salted Caramel",
+        "price": 95,
+        "image": "image/SaltedCaramel.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Strawberry Cheesecake",
+        "price": 95,
+        "image": "image/StrawberryCheesecake.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Blueberry Cheesecake",
+        "price": 95,
+        "image": "image/BlueberryCheesecake.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Peanutbutter Oreo",
+        "price": 95,
+        "image": "image/PeanutButterOreo.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Chocolate Overload",
+        "price": 95,
+        "image": "image/ChocolateOverload.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Oreo Chocolate",
+        "price": 95,
+        "image": "image/OreoChocolate.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Coffee Jelly Overload",
+        "price": 95,
+        "image": "image/CoffeeJellyOverload.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Puto Bumbong",
+        "price": 9,
+        "image": "image/PutoBumbong.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Buko Pandan Overload",
+        "price": 95,
+        "image": "image/BukoPandanOverload.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Ice Scramble Overload",
+        "price": 95,
+        "image": "image/IceScrambleOverload.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Milky Melon",
+        "price": 95,
+        "image": "image/MilkyMelon.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Banoffee Overload",
+        "price": 95,
+        "image": "image/BanoFeeOverload.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Banana Split",
+        "price": 95,
+        "image": "image/BananaSplit.jpg"
+    },
+    {
+        "id": 17,
+        "name": "Ube Keso Overload",
+        "price": 95,
+        "image": "image/UbeKesoOverload.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Avocado Overload",
+        "price": 95,
+        "image": "image/AvocadoOverload.jpg"
+    }
+]
